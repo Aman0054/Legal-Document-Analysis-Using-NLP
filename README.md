@@ -150,4 +150,4 @@ http://localhost:8501
 
 
 
-This project is created for **educational and research purposes**.
+
